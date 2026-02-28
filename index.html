@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Campus System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Smart Campus System</h1>
+    <div>
+        <button onclick="showStudent()">Student Portal</button>
+        <button onclick="showAdmin()">Admin Portal</button>
+    </div>
+</nav>
+
+<!-- STUDENT PORTAL -->
+<section id="studentPortal" class="active">
+
+    <h2>Submit Complaint</h2>
+    <div class="card">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="roll" placeholder="Roll Number">
+        <textarea id="complaint" placeholder="Enter Complaint"></textarea>
+        <button class="primary-btn" onclick="submitComplaint()">Submit Complaint</button>
+    </div>
+
+    <h2>Your Complaints</h2>
+    <div id="complaintList"></div>
+
+    <h2>Upcoming Events</h2>
+    <input type="text" id="eventSearch" placeholder="Search Events..." onkeyup="searchEvents()">
+    <div id="events" class="grid"></div>
+
+    <h2>Send Query</h2>
+    <div class="card">
+        <input type="text" id="qname" placeholder="Your Name">
+        <input type="text" id="qroll" placeholder="Roll Number">
+        <textarea id="query" placeholder="Type your Query"></textarea>
+        <button class="primary-btn" onclick="submitQuery()">Send Query</button>
+    </div>
+
+</section>
+
+<!-- ADMIN PORTAL -->
+<section id="adminPortal">
+
+    <div id="adminLogin" class="card">
+        <h2>Admin Login</h2>
+        <input type="password" id="adminPassword" placeholder="Enter Password">
+        <button class="primary-btn" onclick="adminLogin()">Login</button>
+    </div>
+
+    <div id="adminDashboard" style="display:none;">
+        <h2>Admin Dashboard</h2>
+
+        <div class="dashboard">
+            <div class="card">Total Complaints <h3 id="totalComplaints"></h3></div>
+            <div class="card">Total Queries <h3 id="totalQueries"></h3></div>
+            <div class="card">Total Interested <h3 id="totalInterested"></h3></div>
+        </div>
+
+        <h3>All Complaints</h3>
+        <input type="text" id="adminSearch" placeholder="Search by Name/Roll" onkeyup="searchComplaints()">
+        <div id="adminComplaints"></div>
+
+        <h3>All Queries</h3>
+        <div id="adminQueries"></div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
